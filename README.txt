@@ -26,3 +26,6 @@ Limitations: not a complete implementation of the 37-feature roadmap. OCR, encry
 
 V6.1 Apple Premium presentation update
 Reorganised home, finance, fitness and tools views; new SVG navigation and activity rings; retained legacy editors and module logic. Existing local storage key and viewport settings retained. PDF attachments remain manual-entry, unencrypted, 1 MB maximum. No new scanners or native integrations. Browser test attempted but local navigation blocked by administrator; no verified screenshots or device/interaction/offline results. Run browser-test.py on a permitted local Chromium environment. Back up before updating the same GitHub Pages origin.
+
+6.1.1: PDF text extraction uses pinned PDF.js CDN, requires internet; no OCR or password support. Review all values. PDF engine could not be downloaded or tested in build environment.
+V6.1.2: confirmed payroll summaries, budget actuals, employer selection, duplicate checks, session undo. PDF.js still requires network; no OCR. Back up before updating.
