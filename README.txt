@@ -19,3 +19,10 @@ V5.3: additive Smart Intelligence dashboard. Existing storage key and zoom code 
 V6.0 Ultimate Premium development release
 Additive upgrade from V5.3. Existing caretrack-v1 key retained. New premium60 records, activity rings, offline rule assistant, planner, career dates, workout logging and rest timer, salary analytics and rate simulation, rest/overlap checks, local rules, search, recycle bin and dashboard masking. Work tools remain under More. Back up before replacing files on same origin. Upload premium.js along with all other app files.
 Limitations: not a complete implementation of the 37-feature roadmap. OCR, encrypted vault/PIN, exercise media, recovery heatmap, native integrations, advanced nutrition and full financial analytics remain outstanding. Privacy mode is not security. Browser smoke test blocked by administrator navigation policy; physical iPhone and offline cache testing not performed. Node tests: 5 baseline, 4 smart, 4 premium assertions. UI concept is not pixel-identical. Local rules only run when app is open. Payroll estimates are not authoritative.
+
+6.0.1: Calendar weekday alignment and workplace labels. Main means no named employer assigned. Long labels may be clipped; tap date for shift details.
+
+6.0.2: Attach original PDF in Add/Edit payslip. Enter figures manually; no OCR or automatic extraction. PDFs are local, unencrypted, included in JSON backups. 1 MiB per file, conservative total database size limit. Export backups securely. iOS may download rather than preview.
+
+V6.1 Apple Premium presentation update
+Reorganised home, finance, fitness and tools views; new SVG navigation and activity rings; retained legacy editors and module logic. Existing local storage key and viewport settings retained. PDF attachments remain manual-entry, unencrypted, 1 MB maximum. No new scanners or native integrations. Browser test attempted but local navigation blocked by administrator; no verified screenshots or device/interaction/offline results. Run browser-test.py on a permitted local Chromium environment. Back up before updating the same GitHub Pages origin.
